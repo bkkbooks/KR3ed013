@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3ed013/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 聖濟總錄纂要
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed013.xml
+hash: sha256:87387972b13e25388842a10b3a34e019b0250c341803cc2471263532ac856ed5

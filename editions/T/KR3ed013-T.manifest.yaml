@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3ed013/T/v1
+canonical_location: https://kanripo.org/bkk/KR3ed013/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 聖濟總錄纂要
+  identifiers:
+    krp: KR3ed013
+  tags:
+    kr-categories: KR3ed
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed013.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3ed013_001-T.yaml, hash: 'sha256:87387972b13e25388842a10b3a34e019b0250c341803cc2471263532ac856ed5'}
+table_of_contents: []
+hash: sha256:0120d28dfbd96934ae92305a47a75df54fc5bee9ee96c2cdf043333c261d30bc
