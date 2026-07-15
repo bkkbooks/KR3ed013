@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ed013/v1
 canonical_location: https://kanripo.org/bkk/KR3ed013/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 聖濟總錄纂要
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3ed013_001.yaml
     hash: sha256:87387972b13e25388842a10b3a34e019b0250c341803cc2471263532ac856ed5
 table_of_contents: []
-hash: sha256:7d7c5afd4f3b5db3c8382f3329c1c6b2bf60653204a5bae577a7ec3287aae0b3
+hash: sha256:1d473b0390e8663309810ddacfd30a5ff019a0e85d9c7ab8f85a6a4a2c6bcaf2
